@@ -1,0 +1,14 @@
+h1 {
+    text-align: center;
+}
+.slick-arrow{ z-index: 2; }
+.slick-prev{ left: 0!important; } 
+.slick-next{ right: 0!important; }
+.content {
+    width: 400px;
+    height: 450px;
+}
+#double-slider{
+    width:40%;
+    margin: 0 auto;
+}

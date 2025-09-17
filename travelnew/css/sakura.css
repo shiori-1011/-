@@ -1,0 +1,69 @@
+/* 桜を表示するコンテナのスタイル */
+.cherry-blossom-container {
+    position: relative;
+    height: 300vh; /* コンテナの高さ */
+    width: 100%; /* コンテナの横幅 */
+    overflow: hidden; /* コンテナからはみ出した要素を隠す */
+    z-index: -20;
+}
+/* 桜の花びらのスタイル */
+.petal {
+position: absolute;
+background-color: #fdd3da; /* 花びらの色 */
+border-radius: 150% 0 150% 0;
+animation: animate-petal 10s infinite linear;
+}
+.petal::after {
+content: "";
+position: absolute;
+top: -14%;
+left: -10%;
+display: block;
+width: 100%;
+height: 100%;
+background-color: #f9c3cc;
+border-radius: 150% 0 150% 0;
+transform: rotate(15deg);
+}
+/* 花びらが降るアニメーション */
+@keyframes animate-petal {
+0% {
+    top: 0;
+    opacity: 0;
+    transform: rotate(0deg);
+}
+10% {
+    opacity: 1;
+}
+90% {
+    opacity: 1;
+}
+100% {
+    opacity: 0;
+    top: 100vh;
+    transform: rotate(3000deg);
+}
+}
+.slash {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: #ffffff;
+    top: 120px;
+    font-family: arial black;
+}
+.slash::before,
+.slash::after {
+    content: "";
+    width: 25px;
+    height: 2px;
+    background-color: #ffffff;
+    margin: 0px 4px 4px;
+}
+.slash::before {
+    transform: rotate(45deg);
+}
+.slash::after {
+    transform: rotate(-45deg);
+}

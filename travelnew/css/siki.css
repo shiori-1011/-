@@ -1,0 +1,38 @@
+section {
+  max-width: 653px;
+  margin: 0 auto;
+  text-align: center;
+}
+.center {
+  display: inline-block;
+  text-align: left;
+}
+h6 {
+  font-size: 1.4rem;		/*文字サイズ*/
+	letter-spacing: 0.1em;	/*文字間隔を少しだけ広くする*/
+	font-weight: normal;	/*デフォルトの太字を標準に*/
+  position: relative;
+  display: inline-block;
+  padding: 0 55px;
+  }
+  h6:before, h6:after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  display: inline-block;
+  width: 45px;
+  height: 1px;
+  background-color: black;
+  }
+  
+  h6:before {
+  left:0;
+  }
+  h6:after {
+  right: 0;
+  }
+h5{
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+}

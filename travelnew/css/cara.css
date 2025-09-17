@@ -1,0 +1,70 @@
+/************************************
+** 画像キャプション
+************************************/
+.caption-icon-wrap{
+    margin:0 auto 2em;
+    display:-webkit-box;
+    display:-ms-flexbox;
+    display:flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+ }
+ .caption-icon-wrap > p{
+    position:relative;
+ }
+ .caption-icon-wrap > p > img,.caption-icon-wrap > p >amp-img{
+    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); */
+    display:block;
+ }
+ .caption-icon-wrap > p > amp-img{
+    max-width:800px;
+ }
+ .caption-icon-wrap .img-caption{
+    position: absolute;
+    font-size: 13px; /* フォントサイズ*/
+    line-height:1.5; /* 行間*/
+ }
+ .caption-icon-wrap .caption-icon-img{
+    position: absolute;
+ }
+/************************************
+** 画像キャプション　アイコン①(左上)
+************************************/
+.caption-icon-1{
+    margin-top:5em; /* 上に余白 */
+  }
+  /* 画像説明文 */
+  .caption-icon-1 .img-caption{
+    bottom: 103%; /* 下から数値分移動 */
+    left: 72px; /* 左から数値分移動 */
+  }
+  /* アイコン位置 */
+  .caption-icon-1 .caption-icon-img{
+    top: -63px; /* 上から数値分移動 */
+    left: 5px; /* 左から数値分移動動 */
+  }
+  /* アイコン画像 */
+  .caption-icon-1 .caption-icon-img img,.caption-icon-1 .caption-icon-img amp-img{
+    max-width:60px; /* アイコンサイズ */
+    margin:0 !important;
+    padding:0 !important;
+  }
+  /*(スマホ)480px以下*/
+  @media screen and (max-width: 480px){
+    /* (スマホ)画像説明文 */
+    .caption-icon-1 .img-caption{
+      bottom:103%; /* 下から数値分移動 */
+      left: 52px; /* 左から数値分移動置*/
+      font-size: 12px; /* フォントサイズ*/
+    }
+    /* (スマホ)アイコン位置 */
+    .caption-icon-1 .caption-icon-img{
+      top: -43px; /* 上から数値分移動 */
+      left: 5px; /* 左から数値分移動 */
+    }
+    /* (スマホ)アイコン画像 */
+    .caption-icon-1 .caption-icon-img img,.caption-icon-1 .caption-icon-img amp-img{
+      max-width:40px; /* アイコンサイズ */
+    }
+  }
